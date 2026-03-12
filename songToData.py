@@ -13,6 +13,8 @@ from config import pixelPerSecond
 #Tweakable parameters
 desiredSize = 128
 
+NOTDESIREDVSRIABLE = 256
+
 #Define
 currentPath = os.path.dirname(os.path.realpath(__file__)) 
 
